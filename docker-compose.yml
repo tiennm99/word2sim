@@ -2,8 +2,9 @@ services:
   word2sim:
     build: .
     container_name: word2sim
-    ports:
-      - "8000:8000"
+    # uncomment to use this port
+    # ports:
+    #   - "8000:8000"
     environment:
       MODEL_NAME: word2vec-google-news-300
     volumes:
